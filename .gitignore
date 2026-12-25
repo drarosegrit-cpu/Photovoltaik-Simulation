@@ -1,0 +1,18 @@
+# Python / Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Lokale Backups (nicht benötigt innerhalb von Git)
+_archive/
+**/_archive/
+
+# Tooling / IDE / OS
+.agents/
+.streamlit/secrets.toml
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
